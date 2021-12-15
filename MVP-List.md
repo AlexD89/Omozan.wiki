@@ -27,3 +27,8 @@ Omozan is a clone of Amazon - an e-commerce web application which allows users t
 * Will show no result if no item is found
 ### **7. Production README** (0.5 Days)
 
+## Bonus
+* Categories for different items
+* Save items in the cart for later
+* Wish lists
+

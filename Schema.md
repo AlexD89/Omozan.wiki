@@ -33,6 +33,7 @@
 **Column name**  | **Data type** | **Details**
 -----------------|---------------|------------
 `id`             | integer       | not null, primary key
+`product_qty`    | integer       | not null
 `buyer_id`       | integer       | not null, indexed, foreign key
 `product_id`     | integer       | not null, indexed, foreign key
 `created_at`     | datetime      | not null

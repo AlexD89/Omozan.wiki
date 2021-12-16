@@ -2,9 +2,13 @@
 Omozan is a clone of Amazon - an e-commerce web application which allows users to shop for items in different categories, save items to buy later, read and leave comments for purchased items.
 
 ### **1. Hosting on Heroku (0.5 days)**
-### **2. Authentication (2 days)**
-* Users can login or sign up for new account
+### **2. Splash/Authentication (2 days)**
+* Entry page will feature items for sale
+* Nav bar will contain Logo( also link to home page), search bar,  Login/Signup Button on the right side of nav bar
+* Pressing login will take to login page.
 * Users will be able to choose demo user to skip sign in/sign up process
+* When logged in - "Hello, User" will be displayed at navbar
+* User can look up items without logging in
 * Logged-in user is able to add items to the cart
 * Logged in user is able to checkout
 * On attempt to add to cart or purchase - directed to log in if not loggedin.

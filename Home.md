@@ -1,3 +1,4 @@
 # Welcome to the Omozan wiki!
 
 - [MVP List](https://github.com/AlexD89/Omozan/wiki/MVP-List)
+- [Schema](https://github.com/AlexD89/Omozan/wiki/Schema)

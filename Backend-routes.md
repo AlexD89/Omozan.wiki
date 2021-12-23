@@ -18,12 +18,13 @@
 - `GET /api/products` - Returns a list of all available for sale items 
 - `GET /api/products/:id`- Returns a certain item
 
-### `Carts`
-- `GET /api/carts/:id` - Returns a certain cart
-- `POST /api/carts` - Creates a new cart for User
+### `Cart items`
+- `GET /api/carts` - Returns items in the cart of current user
+- `POST /api/carts` - Adds an item to the cart of current user
+- `PATCH /api/carts/:id` - Updates quantity of items in the cart of current user
+- `DELETE /api/carts/:id` - Delete an item from the cart of current user 
 
 ### `Reviews`
-- `GET /api/reviews/:id` - Returns a certain review
 - `POST /api/reviews` - Creates a review for product
 - `PATCH /api/reviews/:id` - Edit a review for product
 - `DELETE /api/reviews/:id` - Removes a certain review

@@ -18,7 +18,7 @@
 - `GET /api/products` - Returns a list of all available for sale items 
 - `GET /api/products/:id`- Returns a certain item
 
-### `Cart_items`
+### `Carts`
 - `GET /api/carts` - Returns items in the cart of current user
 - `POST /api/carts` - Adds an item to the cart of current user
 - `PATCH /api/carts/:id` - Updates quantity of items in the cart of current user

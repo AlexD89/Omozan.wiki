@@ -19,10 +19,10 @@
 - `GET /api/products/:id`- Returns a certain item
 
 ### `Cart Items`
-- `GET /api/carts` - Returns items in the cart of current user
-- `POST /api/carts` - Adds an item to the cart of current user
-- `PATCH /api/carts/:id` - Updates quantity of items in the cart of current user
-- `DELETE /api/carts/:id` - Delete an item from the cart of current user 
+- `GET /api/cart_items` - Returns items in the cart of current user
+- `POST /api/cart_items` - Adds an item to the cart of current user
+- `PATCH /api/cart_items/:id` - Updates quantity of items in the cart of current user
+- `DELETE /api/cart_items/:id` - Delete an item from the cart of current user 
 
 ### `Reviews`
 - `POST /api/reviews` - Creates a review for product

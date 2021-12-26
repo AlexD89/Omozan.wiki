@@ -4,3 +4,4 @@
 - [Schema](https://github.com/AlexD89/Omozan/wiki/Schema)
 - [Backend routes](https://github.com/AlexD89/Omozan/wiki/Backend-routes)
 - [Sample State](https://github.com/AlexD89/Omozan/wiki/Sample-State)
+- [Frontend Routes]()

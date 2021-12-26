@@ -3,3 +3,4 @@
 - [MVP List](https://github.com/AlexD89/Omozan/wiki/MVP-List)
 - [Schema](https://github.com/AlexD89/Omozan/wiki/Schema)
 - [Backend routes](https://github.com/AlexD89/Omozan/wiki/Backend-routes)
+- [Sample State]()

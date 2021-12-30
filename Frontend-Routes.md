@@ -15,8 +15,8 @@
 
 ## either
 - `/`
-  -NavBar
-  -FeaturedProducts
+  - NavBar
+  - FeaturedProducts
 - `/products`
   - ProductIndex
 - `/products/:id`

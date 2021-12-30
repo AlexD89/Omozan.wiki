@@ -30,7 +30,7 @@
 * index on `name`
 * index on `category_id`
 
-## `category`
+## `categories`
 
 **Column name**  | **Data type** | **Details**
 -----------------|---------------|------------

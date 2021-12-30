@@ -15,7 +15,6 @@
 
 ## either
 - `/`
-  - NavBar
   - FeaturedProducts
 - `/products`
   - ProductIndex

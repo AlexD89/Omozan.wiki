@@ -81,7 +81,6 @@
         reviews: []
     },
     ui: {
-        modal: true/false
     }
 }
 

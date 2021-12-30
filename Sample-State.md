@@ -75,6 +75,13 @@
     },
     session: {
         currentUserId: 1;
+    },
+    errors: {
+        session: [],
+        reviews: []
+    },
+    ui: {
+        modal: true/false
     }
 }
 

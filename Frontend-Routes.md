@@ -9,22 +9,24 @@
 
 ## If not logged in
 - `/login`
-  - Session Form
+  - LoginForm
 - `/signup`
-  - Session Form
+  - SignupForm
 
 ## either
 - `/`
-  - splash page with featured products
+  -NavBar
+  -FeaturedProducts
 - `/products`
-  - full list of products
+  - ProductIndex
 - `/products/:id`
-  - show page for product
+  - ProductIndexItem
 
 ## If logged in
 - `/cart`
-  - List of items in cart of the user
+  - CartIndex
+  - CartIndexItem
 - `/review/new`
-  - New Review form
+  - ReviewForm
 - `/review/:id/edit`
-  - Edit Review form
+  - ReviewForm

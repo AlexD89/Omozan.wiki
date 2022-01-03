@@ -20,7 +20,7 @@
 **Column name**  | **Data type** | **Details**
 -----------------|---------------|------------
 `id`             | integer       | not null, primary key
-`name`           | string        | not null, indexed
+`title`          | string        | not null, indexed
 `description`    | text          | not null
 `price`          | float         | not null
 `category_id`    | integer       | not null, indexed
